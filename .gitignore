@@ -1,0 +1,9 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+*.parquet
+*.csv
+metastore_db/
+derby.log
+spark-warehouse/
